@@ -5,7 +5,7 @@ import com.sahil.demo.model.Cart;
 import com.sahil.demo.model.User;
 import com.sahil.demo.request.AddItemRequest;
 
-public interface CartItemService {
+public interface CartService {
 
     public Cart createCart(User user);
 
