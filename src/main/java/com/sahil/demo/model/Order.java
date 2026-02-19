@@ -16,6 +16,7 @@ import java.util.List;
 @AllArgsConstructor
 public class Order {
 
+    @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Long Id;
 
@@ -36,7 +37,7 @@ public class Order {
     private Address shippingAddress;
 
     @Embedded
-    private PaymentDetails payementDetails = new PayementDetails();
+    private PaymentDetails payementDetails = new PaymentDetails();
 
     private double totelPrice;
 

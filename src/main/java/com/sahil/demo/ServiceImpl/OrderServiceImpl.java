@@ -25,7 +25,7 @@ public class OrderServiceImpl implements OrderService {
 
     @Override
     public Order createOrder(User user, Address shippingAddress) {
-
+        return null;
     }
 
     @Override

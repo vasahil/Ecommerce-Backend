@@ -26,6 +26,7 @@ public class Review {
     private User user;
 
 
+    private String review;
     private LocalDateTime createdAt;
 
 
